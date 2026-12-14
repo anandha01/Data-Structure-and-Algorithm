@@ -1,0 +1,35 @@
+characters = input("Enter the string: ")
+
+char1 = []
+
+for i in characters:
+
+    if i == "[" or i == "{" or i == "(":
+        char1.append(i)
+
+    elif i == "]" or i == "}" or i == ")":
+
+        if len(char1) == 0:
+            print("No")
+            break
+
+        a = char1.pop()
+
+        if a == "{" and i == "}":
+            continue
+
+        elif a == "[" and i == "]":
+            continue
+
+        elif a == "(" and i == ")":
+            continue
+
+        else:
+            print("No")
+            break
+
+else:
+    if len(char1) == 0:
+        print("Yes")
+    else:
+        print("No")
