@@ -98,6 +98,7 @@ For every problem, I follow these steps:
 - Python
 - VS Code
 - Git & GitHub
+- Google Colab
 
 ## 🚀 My Goal
 
