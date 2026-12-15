@@ -1,6 +1,10 @@
 # 🧠 Data Structures & Algorithms (DSA)
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Language-Python-blue?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Language-Python-blue?style=for-the-badge\&logo=python\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Focus-Problem%20Solving-green?style=for-the-badge](https://img.shields.io/badge/Focus-Problem%20Solving-green?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/Status-Learning-orange?style=for-the-badge](https://img.shields.io/badge/Status-Learning-orange?style=for-the-badge)"/> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Language-Python-blue?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Focus-Problem%20Solving-green?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Status-Learning-orange?style=for-the-badge"/>
+</p>
 
 ## 👨‍💻 About This Repository
 
@@ -22,23 +26,23 @@ I regularly practice coding problems and upload solutions with a focus on unders
 
 ## 📚 Topics Covered
 
-| Category     | Topics                                |
-| ------------ | ------------------------------------- |
-| Basic Python | Loops, Conditions, Functions          |
-| Numbers      | Reverse Number, Palindrome, Factorial |
-| Strings      | String Reversal, Anagrams, Palindrome |
-| Lists        | Second Largest, Duplicate Removal     |
-| Searching    | Linear Search, Binary Search          |
-| Sorting      | Bubble Sort, Selection Sort           |
-| Recursion    | Factorial, Fibonacci                  |
-| Stack        | Balanced Parentheses                  |
-| Hashing      | Dictionaries, Frequency Counting      |
-| Algorithms   | Two Pointers, Sliding Window          |
+| Category | Topics |
+|---|---|
+| Basic Python | Loops, Conditions, Functions |
+| Numbers | Reverse Number, Palindrome, Factorial |
+| Strings | String Reversal, Anagrams, Palindrome |
+| Lists | Second Largest, Duplicate Removal |
+| Searching | Linear Search, Binary Search |
+| Sorting | Bubble Sort, Selection Sort |
+| Recursion | Factorial, Fibonacci |
+| Stack | Balanced Parentheses |
+| Hashing | Dictionaries, Frequency Counting |
+| Algorithms | Two Pointers, Sliding Window |
 
 ## 📂 Repository Structure
 
 ```text
-DSA-Python/
+DSA-Python-Practice/
 │
 ├── Basic_Problems/
 │   ├── reverse_number.py
@@ -66,20 +70,20 @@ DSA-Python/
 
 ## 📈 My Progress
 
-| Topic                 | Status        |
-| --------------------- | ------------- |
+| Topic | Status |
+|---|---|
 | Basic Python Problems | 🟡 Practicing |
-| Strings               | 🟡 Practicing |
-| Lists                 | 🟡 Practicing |
-| Recursion             | 🟡 Practicing |
-| Searching & Sorting   | ⏳ Upcoming    |
-| Stack & Queue         | ⏳ Upcoming    |
-| Trees & Graphs        | ⏳ Upcoming    |
-| Dynamic Programming   | ⏳ Upcoming    |
+| Strings | 🟡 Practicing |
+| Lists | 🟡 Practicing |
+| Recursion | 🟡 Practicing |
+| Searching & Sorting | ⏳ Upcoming |
+| Stack & Queue | ⏳ Upcoming |
+| Trees & Graphs | ⏳ Upcoming |
+| Dynamic Programming | ⏳ Upcoming |
 
 ## 💡 Problem-Solving Approach
 
-For every problem, I try to follow these steps:
+For every problem, I follow these steps:
 
 1. Understand the problem statement.
 2. Identify the input and expected output.
@@ -105,4 +109,8 @@ This repository will continue to grow as I explore more advanced DSA concepts.
 
 ---
 
-\<p align="center">   \<b>Learning • Practicing • Improving • Building\</b>   \<br>\<br>   ⭐ Thanks for visiting my repository! \</p>
+<p align="center">
+  <b>Learning • Practicing • Improving • Building</b>
+  <br><br>
+  ⭐ Thanks for visiting my repository!
+</p>
