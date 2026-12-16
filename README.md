@@ -99,7 +99,7 @@ For every problem, I follow these steps:
 - VS Code
 - Git & GitHub
 - Google Colab
-
+- SQL/Mongo DB
 ## 🚀 My Goal
 
 Consistency over perfection!
