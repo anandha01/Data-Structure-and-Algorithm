@@ -7,3 +7,4 @@ for i in range(num):
         print(digit, end="")
 
     num = num // 10
+    print(num)
