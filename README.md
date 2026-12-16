@@ -28,7 +28,7 @@ I regularly practice coding problems and upload solutions with a focus on unders
 
 | Category | Topics |
 |---|---|
-| Basic Python | Loops, Conditions, Functions |
+| Basic Python | Loops, Conditions, Functions | SQL |
 | Numbers | Reverse Number, Palindrome, Factorial |
 | Strings | String Reversal, Anagrams, Palindrome |
 | Lists | Second Largest, Duplicate Removal |
@@ -99,7 +99,8 @@ For every problem, I follow these steps:
 - VS Code
 - Git & GitHub
 - Google Colab
-- SQL/Mongo DB
+- SQL
+
 ## 🚀 My Goal
 
 Consistency over perfection!
